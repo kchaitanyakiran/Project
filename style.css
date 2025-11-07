@@ -1,0 +1,124 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f5f8ff;
+  color: #222;
+}
+
+/* Login Page */
+.login-container {
+  max-width: 400px;
+  margin: 100px auto;
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+.login-container h1 {
+  text-align: center;
+  color: #004aad;
+}
+.login-container form {
+  display: flex;
+  flex-direction: column;
+}
+.login-container input, select {
+  margin-top: 10px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+.login-container button {
+  margin-top: 15px;
+  padding: 10px;
+  background: #004aad;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.login-container button:hover {
+  background: #00307d;
+}
+.divider {
+  text-align: center;
+  margin: 20px 0;
+}
+.demo-buttons {
+  display: flex;
+  justify-content: space-between;
+}
+.demo-buttons button {
+  flex: 1;
+  margin: 5px;
+  background: #28a745;
+}
+.demo-buttons button:hover {
+  background: #1e7e34;
+}
+
+/* Dashboard Layout */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 220px;
+  height: 100%;
+  background: #111;
+  color: white;
+  padding-top: 20px;
+}
+.sidebar h2 {
+  text-align: center;
+}
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+.sidebar ul li {
+  text-align: center;
+}
+.sidebar ul li a, .sidebar ul li button {
+  display: block;
+  color: white;
+  text-decoration: none;
+  padding: 12px;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+.sidebar ul li a:hover, .sidebar ul li a.active {
+  background: #004aad;
+}
+.main-content {
+  margin-left: 240px;
+  padding: 20px;
+}
+.cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.card {
+  background: white;
+  padding: 20px;
+  flex: 1;
+  min-width: 150px;
+  border-radius: 10px;
+  box-shadow: 0 0 5px #ccc;
+  text-align: center;
+}
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background: white;
+}
+.data-table th, .data-table td {
+  border: 1px solid #ccc;
+  padding: 10px;
+}
+.data-table th {
+  background: #004aad;
+  color: white;
+}
